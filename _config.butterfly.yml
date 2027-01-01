@@ -46,7 +46,7 @@ code_blocks:
 # Formal:
 #   icon: link || the description || color
 social:
-  fab fa-github: https://github.com/lvye030717 || Github
+  fab fa-github: https://github.com/loxenlog || Github
   fab fa-steam: https://steamcommunity.com/id/Lvvvye/ || Steam
 
 # --------------------------------------
@@ -56,7 +56,7 @@ social:
 favicon: /img/favicon.png
 
 avatar:
-  img: /img/butterfly-icon.png
+  img: https://s2.loli.net/2023/11/22/FJGdCsgU32D5rzY.jpg
   effect: false
 
 # Disable all banner images
@@ -66,7 +66,7 @@ disable_top_img: false
 default_top_img:
 
 # The banner image of index page
-index_img:
+index_img: https://s2.loli.net/2023/11/22/gKeNr6OvGyd4HRi.jpg
 
 # The banner image of archive page
 archive_img:
