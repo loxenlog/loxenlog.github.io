@@ -1077,9 +1077,8 @@ inject:
   head:
     - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.css">
   bottom:
-    - <meting-js server="netease" type="playlist" id="9319517515" fixed="true" autoplay="false" order="random" volume="0.7"></meting-js>
+    - <script src="/js/music-player.js"></script>
     - <script src="https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.js"></script>
-    - <script src="https://cdn.jsdelivr.net/npm/meting@2/dist/Meting.min.js"></script>
 
 # CDN Settings
 # Don't modify the following settings unless you know how they work
