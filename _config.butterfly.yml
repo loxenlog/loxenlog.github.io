@@ -46,8 +46,8 @@ code_blocks:
 # Formal:
 #   icon: link || the description || color
 social:
-  fab fa-github: https://github.com/loxenlog || Github
   fab fa-steam: https://steamcommunity.com/id/Lvvvye/ || Steam
+  fab fa-bilibili: https://space.bilibili.com/3546949145856386 || Bilibili
 
 # --------------------------------------
 # Image Settings
@@ -291,7 +291,7 @@ aside:
       enable: true
       icon: fab fa-github
       text: Follow Me
-      link: https://github.com/xxxxxx
+      link: https://github.com/loxenlog
   card_announcement:
     enable: true
     content: This is my Blog
